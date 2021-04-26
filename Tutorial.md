@@ -1,11 +1,11 @@
 ## Table Of Content
-1. [Installation](https://github.com/ThatsLiamS/discord.js-ghost-ping/blob/main/docs/tutorial.md#1-installation)
-2. [Basic Usage](https://github.com/ThatsLiamS/discord.js-ghost-ping/blob/main/docs/tutorial.md#2-basic-usage)
-- [Detectors](https://github.com/ThatsLiamS/discord.js-ghost-ping/blob/main/docs/tutorial.md#set-up-the-detectors)
-- [parameters](https://github.com/ThatsLiamS/discord.js-ghost-ping/blob/main/docs/tutorial.md#required-parameters)
-3. [Customisation](https://github.com/ThatsLiamS/discord.js-ghost-ping/blob/main/docs/tutorial.md#3-Customisation)
-- [Embed](https://github.com/ThatsLiamS/discord.js-ghost-ping/blob/main/docs/tutorial.md#embed)
-- [Channel](https://github.com/ThatsLiamS/discord.js-ghost-ping/blob/main/docs/tutorial.md#channel)
+1. [Installation](https://github.com/ThatsLiamS/discord.js-ghost-ping/wiki/Tutorial#1-installation)
+2. [Basic Usage](https://github.com/ThatsLiamS/discord.js-ghost-ping/wiki/Tutorial#2-basic-usage)
+- [Detectors](https://github.com/ThatsLiamS/discord.js-ghost-ping/wiki/Tutorial#set-up-the-detectors)
+- [parameters](https://github.com/ThatsLiamS/discord.js-ghost-ping/wiki/Tutorial#required-parameters)
+3. [Customisation](https://github.com/ThatsLiamS/discord.js-ghost-ping/wiki/Tutorial#3-Customisation)
+- [Embed](https://github.com/ThatsLiamS/discord.js-ghost-ping/wiki/Tutorial#embed)
+- [Channel](https://github.com/ThatsLiamS/discord.js-ghost-ping/wiki/Tutorial#channel)
 # **1. Installation**
 In order to use the package, you first need to install it. 
 
