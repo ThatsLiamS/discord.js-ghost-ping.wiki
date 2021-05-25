@@ -87,6 +87,13 @@ GhostPing.detector('messageDelete', message, {
     channel: `Channel ID`
 })
 ```
+### Ignore Permissions
+Use the object value `ingorePerms` to select which permissions you want to ignore. If the author has any one these, the ghost ping will be not triggered.
+```js
+GhostPing.detector('messageDelete', message, {
+    ignorePerms: ['KICK_MEMBERS', 'MANAGE_MESSAGES']
+})
+```
 ### Fully Customised 
 ```js
 GhostPing.detector("messageDelete", message, {
@@ -94,6 +101,7 @@ GhostPing.detector("messageDelete", message, {
     color: `C0C0C0`,
     footer: `Don't Ghost Ping, smh`,
     picture: `https://imgur.com/a/floxQHv`,
-    channel: message.channel.id
+    channel: message.channel.id,
+    ignorePerms: []
 })
 ```
